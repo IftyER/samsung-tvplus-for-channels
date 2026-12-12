@@ -1,6 +1,6 @@
 # Samsung TV Plus for TiviMate
 
-Generated on: 2026-12-11 14:08:08 UTC
+Generated on: 2026-12-12 14:02:55 UTC
 
 ## Files
 
